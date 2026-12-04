@@ -68,7 +68,7 @@ GEM
     prism (2.1.0-x86_64-darwin)
     prism (2.1.0-x86_64-linux-gnu)
     racc (1.8.1)
-    rack (3.2.8)
+    rack (3.2.9)
     rails-dom-testing (2.3.0)
       activesupport (>= 5.0.0)
       minitest
